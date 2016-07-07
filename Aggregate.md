@@ -1,3 +1,5 @@
+
+***
 Applies an accumulator function over a sequence. The specified seed value is used as the initial accumulator value, and the specified function is used to select the result value.
 
 
