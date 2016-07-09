@@ -11,7 +11,7 @@ DefaultIfEmpty([defaultValue])
 The value to return if the sequence is empty.
 
 ### Return Value
-An Enumerable that contains defaultValue if source is empty; otherwise, source.
+An Enumerable that contains defaultValue if source is empty; otherwise, source. If no defaultValue value specified it will return *undefined*.
 
 ## Remarks
 This method is implemented by using deferred execution. The immediate return value is an object that stores all the information that is required to perform the action. The query represented by this method is not executed until the object is enumerated.
