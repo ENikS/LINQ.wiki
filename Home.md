@@ -1,4 +1,4 @@
-LINQ library is a set of features that extends powerful query capabilities to any JavaScript based language. This library is a complete implementation of LINQ (Language-Integrated Query) spec.
+This library is a set of features that extends powerful query capabilities to any JavaScript based language. This library is a complete implementation of LINQ (Language-Integrated Query) pattern.
 
 The methods in this class provide an implementation of the standard query operators for querying data sources that implement Iterable. The standard query operators are general purpose methods that follow the LINQ pattern and enable you to express traversal, filter, and projection operations over data in JavaScript or any related programming languages (TypeScript, CoffeeScript, etc). Methods that are used in a query that returns a sequence of values do not consume the target data until the query object is enumerated. This is known as deferred execution. Methods that are used in a query that returns a singleton value execute and consume the target data immediately.
 
