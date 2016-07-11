@@ -18,7 +18,7 @@ A function to test each element for a condition. ```Boolean predicate(TSource)``
 The enumeration of source collection is stopped as soon as the result can be determined.
 
 ## Example
-The following code example demonstrates how to use Any to determine whether any element in a sequence satisfies a condition.
+The following code example demonstrates how to use **Any** to determine whether any element in a sequence satisfies a condition.
 ```javascript
 class Pet {
     constructor(name, age, vaccinated) {
