@@ -34,7 +34,8 @@ var pets = [ new Pet("Barley", 10, true),
              new Pet("Whiskers", 6, false) ];
 
 // Determine whether any pets over age 1 are also unvaccinated.
-var unvaccinated = pets.Any(p => p.Age > 1 && p.Vaccinated == false);
+var unvaccinated = Enumerable.asEnumerable(pets)
+                             .Any(p => p.Age > 1 && p.Vaccinated == false);
 
 // This code produces the following output:
 // There are unvaccinated animals over age one.
