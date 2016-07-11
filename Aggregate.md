@@ -29,7 +29,7 @@ The transformed final accumulator value.
 ## Remarks
 The *Aggregate* method makes it simple to perform a calculation over a sequence of values. This method works by calling ```func``` one time for each element in source. Each time ```func``` is called, *Aggregate* passes both the element from the sequence and an aggregated value (as the first argument to ```func```). The value of the ```seed``` parameter is used as the initial aggregate value. The result of ```func``` replaces the previous aggregated value. The final result of func is passed to ```resultSelector``` to obtain the final result of Aggregate.
 
-### Examples
+### Examples  
 The following code example demonstrates how to use Aggregate to apply an accumulator function and a result selector.
 ```javascript
 var Enumerable = require("linq-es2015");
@@ -47,3 +47,4 @@ var longestName =
 // This code produces the following output:
 // The fruit with the longest name is PASSIONFRUIT. 
 ```
+[Try it out](https://tonicdev.com/eniks/linq-aggregate)
