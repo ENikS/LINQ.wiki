@@ -39,6 +39,7 @@ var unvaccinated = Enumerable.asEnumerable(pets)
 
 // This code produces the following output:
 // There are unvaccinated animals over age one.
-console.log("There" + (unvaccinated ? "are" : "are not any") +"unvaccinated animals over age one.");
+console.log("There" + (unvaccinated ? "are" : "are not any") +
+            "unvaccinated animals over age one.");
 ```
 [Try it out](https://tonicdev.com/eniks/linq-any)
