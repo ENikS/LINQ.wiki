@@ -21,11 +21,11 @@ The enumeration of source collection is stopped as soon as the result can be det
 The following code example demonstrates how to use Any to determine whether any element in a sequence satisfies a condition.
 ```javascript
 class Pet {
-  constructor(name, age, vaccinated) {
-    this.Name = name;
-    this.Age = age;
-    this.Vaccinated = vaccinated;
-  }
+    constructor(name, age, vaccinated) {
+        this.Name = name;
+        this.Age = age;
+        this.Vaccinated = vaccinated;
+    }
 }
 
 // Create an array of Pets.
