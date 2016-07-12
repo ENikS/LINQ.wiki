@@ -8,11 +8,11 @@ AsEnumerable(source)
 ### Parameters
 
 #### source
-The input sequence typed as Iterable<T>.
+The input sequence typed as ```Iterable<T>```.
 
 ### Return Value
 Enumerable interface 
 
 ## Remarks
-The AsEnumerable method has no effect other than to change the Iterable type of source to Enumerable<T>. Once converted it could be used to query date using LINQ methods.
+The AsEnumerable method has no effect other than to change the Iterable type of source to ```Enumerable<T>```. Once converted it could be used to query date using LINQ methods.
 
