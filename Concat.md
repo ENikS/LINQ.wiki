@@ -27,16 +27,16 @@ class Pet {
     }
 }
 
-var catsArray = [ new Pet("Barley", Age=8 ),
-                  new Pet("Boots", Age=4 ),
-                  new Pet("Whiskers", Age=1 ) ];
+var arrayOfCats = [ new Pet("Barley", Age=8 ),
+                    new Pet("Boots", Age=4 ),
+                    new Pet("Whiskers", Age=1 ) ];
 
-var dogsArray = [ new Pet("Bounder", Age=3 ),
-                  new Pet("Snoopy", Age=14 ),
-                  new Pet("Fido", Age=9 ) ];
+var arrayOfDogs = [ new Pet("Bounder", Age=3 ),
+                    new Pet("Snoopy", Age=14 ),
+                    new Pet("Fido", Age=9 ) ];
 
-var cats = Enumerable.asEnumerable(catsArray);
-var dogs = Enumerable.asEnumerable(dogsArray);
+var cats = Enumerable.asEnumerable(arrayOfCats);
+var dogs = Enumerable.asEnumerable(arrayOfDogs);
 
 var query = cats.Select(cat => cat.Name).Concat(dogs.Select(dog => dog.Name));
 
