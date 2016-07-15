@@ -14,7 +14,7 @@ A transform function to apply to each element. ```TElement selector(TSource)```
 The average of the sequence of values
 
 ## Remarks
-If no **selector** function is specified the implementation assumes sequence of **number** values.
+If no ```selector``` function is specified the implementation assumes sequence of ```number``` values.
 
 ## Example 
 The following code example demonstrates how to use ```Average``` to calculate an average.
