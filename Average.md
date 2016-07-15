@@ -17,6 +17,7 @@ The average of the sequence of values
 If no **selector** function is specified the implementation assumes sequence of **number** values.
 
 ## Example 
+The following code example demonstrates how to use ```Average``` to calculate an average.
 ```javascript
 var fruits = [ "apple", "banana", "mango", "orange", "passionfruit", "grape" ];
 
