@@ -8,15 +8,15 @@ GroupBy(keySelector[, elementSelector[, resultSelector]])
 ### Parameters
 
 #### keySelector
-A function to extract the key for each element: 
+A function to extract the key for each element: <br/>
 ```TKey keySelector(TSource)```
 
 #### elementSelector
-A function to map each source element to an element in an grouping: 
+A function to map each source element to an element in an grouping: <br/>
 ```TElement elementSelector(TSource)```
 
 #### resultSelector
-A function to create a result value from each group: 
+A function to create a result value from each group: <br/> 
 ```TResult resultSelector(TKey, Iterable<TElement>)```
 
 ### Return Value
