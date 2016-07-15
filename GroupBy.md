@@ -8,13 +8,16 @@ GroupBy(keySelector[, elementSelector[, resultSelector]])
 ### Parameters
 
 #### keySelector
-A function to extract the key for each element: ```TKey keySelector(TSource)```
+A function to extract the key for each element: 
+```TKey keySelector(TSource)```
 
 #### elementSelector
-A function to map each source element to an element in an grouping: ```TElement elementSelector(TSource)```
+A function to map each source element to an element in an grouping: 
+```TElement elementSelector(TSource)```
 
 #### resultSelector
-A function to create a result value from each group: ```TResult resultSelector(TKey, Iterable<TElement>)```
+A function to create a result value from each group: 
+```TResult resultSelector(TKey, Iterable<TElement>)```
 
 ### Return Value
 A collection of elements of type TResult where each element represents a projection over a group and its key.
