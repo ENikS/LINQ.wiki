@@ -15,10 +15,12 @@ Aggregate([seed,] func[, resultSelector])
 The initial accumulator value.
 
 #### func
-An accumulator function to be invoked on each element. ```TAccumulate func(TAccumulate, TSource)```
+An accumulator function to be invoked on each element. <br/>
+```TAccumulate func(TAccumulate, TSource)```
 
 #### resultSelector
-A function to transform the final accumulator value into the result value. ```TResult resultSelector(TAccumulate)```
+A function to transform the final accumulator value into the result value. <br/>
+```TResult resultSelector(TAccumulate)```
 
 
 ### Return Value
