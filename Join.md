@@ -11,13 +11,16 @@ Join(inner, sourceKeySelector, innerKeySelector, resultSelector)
 The sequence to join to the source sequence.
 
 #### sourceKeySelector
-A function to extract the join key from each element of the source sequence: ```TSourceKey sourceKeySelector(TSource)```
+A function to extract the join key from each element of the source sequence: <br/>
+```TSourceKey sourceKeySelector(TSource)```
 
 #### innerKeySelector
-A function to extract the join key from each element of the inner sequence: ```TInnerKey innerKeySelector(TInner)```
+A function to extract the join key from each element of the inner sequence: <br/>
+```TInnerKey innerKeySelector(TInner)```
 
 #### resultSelector
-A function to create a result element from two matching elements: ```TResult resultSelector(TSource, TInner)```
+A function to create a result element from two matching elements: <br/>
+```TResult resultSelector(TSource, TInner)```
 
 ### Return Value
 An Iterable that has elements of type TResult that are obtained by performing an inner join on two sequences.
