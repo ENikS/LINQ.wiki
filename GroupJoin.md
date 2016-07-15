@@ -9,13 +9,16 @@ GroupJoin(inner, outerKeySelector, innerKeySelector, resultSelector])
 The sequence to join to the first sequence.
 
 #### outerKeySelector
-A function to extract the join key from each element of the first sequence: ```TKey outerKeySelector(TSource)```
+A function to extract the join key from each element of the first sequence: <br/>
+```TKey outerKeySelector(TSource)```
 
 #### innerKeySelector
-A function to extract the join key from each element of the second sequence: ```TKey innerKeySelector(TInner)```
+A function to extract the join key from each element of the second sequence: <br/>
+```TKey innerKeySelector(TInner)```
 
 #### resultSelector
-A function to create a result element from an element from the first sequence and a collection of matching elements from the second sequence: ```TResult resultSelector(TSource, Iterable<TInner>)```
+A function to create a result element from an element from the first sequence and a collection of matching elements from the second sequence: <br/>
+```TResult resultSelector(TSource, Iterable<TInner>)```
 
 ### Return Value
 An Iterable that contains elements of type TResult that are obtained by performing a grouped join on two sequences.
