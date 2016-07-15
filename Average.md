@@ -13,6 +13,18 @@ A transform function to apply to each element. ```TElement selector(TSource)```
 ### Return Value
 The average of the sequence of values
 
-
 ## Remarks
 If no **selector** function is specified the implementation assumes sequence of **number** values.
+
+## Example 
+```javascript
+var fruits = [ "apple", "banana", "mango", "orange", "passionfruit", "grape" ];
+
+var average = Enumerable.asEnumerable(fruits).Average(s => s.Length);
+
+console.log("The average string length is " + average);
+
+// This code produces the following output:
+// The average string length is 6.5. 
+```
+[Try it out](https://tonicdev.com/eniks/linq-average)
