@@ -50,8 +50,17 @@ var query = pets.GroupBy( pet => Math.floor(pet.Age), pet => pet.Age, (baseAge, 
                           return { Key: baseAge, 
                                    Count: ages.length, 
                                    Min: Enumerable.asEnumerable(ages).Min(), 
-                                   Max: Enumerable.asEnumerable(ages).Max() }})
-                .ToArray();
+                                   Max: Enumerable.asEnumerable(ages).Max() }});
+
+// Iterate over each anonymous type.
+for (var result of query)
+{
+    console.log("Age group: " + result.Key);
+    console.log("Number of pets in this age group: " + result.Count);
+    console.log("Minimum age: " + result.Min);
+    console.log("Maximum age: " + result.Max);
+}
+
 /*  This code produces the following output:
 
         Age group: 8
