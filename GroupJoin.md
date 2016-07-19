@@ -42,6 +42,7 @@ class Person {
         this.Name = name;
     }
 }
+
 class Pet {
     constructor(name, owner) {
         this.Name = name;
@@ -101,3 +102,4 @@ var query =
    Whiskers
 */
 ```
+[Try it out](https://tonicdev.com/eniks/linq-groupjoin)
