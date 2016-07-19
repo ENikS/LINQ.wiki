@@ -33,3 +33,71 @@ The ```resultSelector``` function is called only one time for each outer element
 
 ```GroupJoin``` preserves the order of the elements of outer, and for each element of outer, the order of the matching elements from inner.
 ```GroupJoin``` has no direct equivalent in traditional relational database terms. However, this method does implement a superset of inner joins and left outer joins. Both of these operations can be written in terms of a grouped join.
+
+## Example
+The following code example demonstrates how to use ```GroupJoin``` to perform a grouped join on two sequences.
+```javascript
+class Person {
+    constructor(name) {
+        this.Name = name;
+    }
+}
+class Pet {
+    constructor(name, owner) {
+        this.Name = name;
+        this.Owner = owner;
+    }
+}
+
+var magnus = new Person("Hedlund, Magnus");
+var terry = new Person("Adams, Terry");
+var charlotte = new Person("Weiss, Charlotte");
+
+var peopleArray = [ magnus, terry, charlotte ];
+var petsArray   = [ new Pet("Barley", terry), 
+                    new Pet("Boots", terry),
+                    new Pet("Whiskers", charlotte),
+                    new Pet("Daisy", magnus) ];
+
+var people = Enumerable.asEnumerable(peopleArray);
+var pets = Enumerable.asEnumerable(petsArray);
+
+// Create a list where each element is an anonymous 
+// type that contains a person's name and 
+// a collection of names of the pets they own.
+var query =
+        people.GroupJoin(pets,
+                         person => person,
+                         pet => pet.Owner,
+                         (person, petCollection) => {
+                             return {
+                                 OwnerName: person.Name,
+                                 Pets: Enumerable.asEnumerable(petCollection)
+                                                 .Select(pet => pet.Name)
+                             }});
+
+    for (var obj of query)
+    {
+        // Output the owner's name.
+        console.log(obj.OwnerName + ":");
+        
+        // Output each of the owner's pet's names.
+        for (var pet of obj.Pets)
+        {
+            console.log("  " + pet);
+        }
+    }
+
+
+/*
+ This code produces the following output:
+
+ Hedlund, Magnus:
+   Daisy
+ Adams, Terry:
+   Barley
+   Boots
+ Weiss, Charlotte:
+   Whiskers
+*/
+```
