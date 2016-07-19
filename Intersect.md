@@ -18,3 +18,23 @@ This method is implemented by using deferred execution. The immediate return val
 The intersection of two sets A and B is defined as the set that contains all the elements of A that also appear in B, but no other elements.
 
 When the object returned by this method is enumerated, Intersect enumerates source, collecting all distinct elements of that sequence. It then enumerates second, marking those elements that occur in both sequences. Finally, the marked elements are yielded in the order in which they were collected.
+
+## Example
+The following code example demonstrates how to use ```Intersect``` to return the elements that appear in each of two sequences.
+```javascript
+var id1 = Enumerable.asEnumerable([ 44, 26, 92, 30, 71, 38 ]);
+var id2 = Enumerable.asEnumerable([ 39, 59, 83, 47, 26, 4, 30 ]);
+
+var both = id1.Intersect(id2);
+
+for (var id of both)
+    console.log(id);
+
+/*
+ This code produces the following output:
+
+ 26
+ 30
+*/
+```
+[Try it out](https://tonicdev.com/eniks/linq-intersect)
