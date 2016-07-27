@@ -2,19 +2,22 @@ Groups results by contiguous keys.
 
 ## Syntax
 ```
-ChunkBy(keySelect, [[elementSelector], resultSelector])
+ChunkBy(keySelect[[, elementSelector], resultSelector])
 ```
 
 ### Parameters
 
 #### keySelect 
-A function to extract a key from an element
+A function to extract a key from an element: <br/>
+```TKey keySelect(TSource[, index])```
 
 #### elementSelector 
-A transform function to produce a result element value from each element
+A transform function to produce a result element value from each element: <br/>
+```TElement elementSelector(TSource)```
 
 #### resultSelector 
-A function to transform the final accumulator value into the result value.
+A function to transform the final accumulator value into the result value: <br/> 
+```TResult resultSelector(TKey, Iterable<TElement>)```
 
 ### Return Value
 An Enumerable that contains grouped elements from the source sequence.
