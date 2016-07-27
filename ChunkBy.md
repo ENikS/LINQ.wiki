@@ -40,6 +40,26 @@ The following example shows how to group elements into chunks that represent sub
    B  | cool  
    B  | !     
 
+```javascript
+var phrase = [
+    { key: "A", value: "We" },
+    { key: "A", value: "think" },
+    { key: "A", value: "that" },
+    { key: "B", value: "Linq" },
+    { key: "C", value: "is" },
+    { key: "A", value: "really" },
+    { key: "B", value: "cool" },
+    { key: "B", value: "!" }
+]
+
+var enumerable = Enumerable.asEnumerable(phrase);
+var keySelect = function (item){ return item.key; };
+var elementSelector = function (item){ return item.value; };
+var resultSelector = function (key, element){ return element; };
+
+var result = enumerable.ChunkBy(keySelect, elementSelector, resultSelector)
+                       .ToArray();
+/*
 The following groups will be created in this order:
 
 1. We, think, that
@@ -47,8 +67,6 @@ The following groups will be created in this order:
 3. is
 4. really
 5. cool, !
-
-```javascript
-
+*/
 ```
 [Try it out](https://tonicdev.com/eniks/linq-chunkby)
