@@ -11,6 +11,7 @@ The methods in this class provide an implementation of the standard query operat
 [Average]                   (./average)                  | Computes the average of a sequence of Decimal values.
 [Cast]                      (./cast)                       | Casts the elements of an IEnumerable to the specified type.
 [Concat]                    (./concat)                     | Concatenates two sequences.
+[ChunkBy]                    (./chunkby)                     | Group results by contiguous keys.
 [Contains]                (./contains)                   | Determines whether a sequence contains a specified element by using the default equality comparer.
 [Count]                     (./count)                      | Returns the number of elements in a sequence.
 [DefaultIfEmpty]      (./defaultifempty)       | Returns the elements of the specified sequence or the type parameter's default value in a singleton collection if the sequence is empty.
