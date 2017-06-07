@@ -4,31 +4,31 @@ The methods in this class provide an implementation of the standard query operat
 
 | Name |    Description |
 | --- | --- |
-[Aggregate]           (./aggregate)              | Applies an accumulator function over a sequence.
-[All]                         (./all)                          | Determines whether all elements of a sequence satisfy a condition.
-[Any]                         (./any)                          | Determines whether a sequence contains any elements.
-[AsEnumerable]        (./asenumerable)             | Returns the input typed as Iterable.
-[Average]                   (./average)                  | Computes the average of a sequence of Decimal values.
-[Cast]                      (./cast)                       | Casts the elements of an IEnumerable to the specified type.
-[Concat]                    (./concat)                     | Concatenates two sequences.
-[ChunkBy]                    (./chunkby)                     | Group results by contiguous keys.
-[Contains]                (./contains)                   | Determines whether a sequence contains a specified element by using the default equality comparer.
-[Count]                     (./count)                      | Returns the number of elements in a sequence.
-[DefaultIfEmpty]      (./defaultifempty)       | Returns the elements of the specified sequence or the type parameter's default value in a singleton collection if the sequence is empty.
-[Distinct]                (./distinct)                   | Returns distinct elements from a sequence by using the default equality comparer to compare values.
-[ElementAt]               (./elementat)              | Returns the element at a specified index in a sequence.
-[ElementAtOrDefault]  (./elementatordefault) | Returns the element at a specified index in a sequence or a default value if the index is out of range.
-[Except]                    (./except)                     | Produces the set difference of two sequences by using the default equality comparer to compare values.
-[First]                     (./first)                      | Returns the first element of a sequence.
-[FirstOrDefault]        (./firstordefault)         | Returns the first element of a sequence, or a default value if the sequence contains no elements.
-[GroupBy]                   (./groupby)                  | Groups the elements of a sequence according to a specified key selector function.
-[GroupJoin]               (./groupjoin)              | Correlates the elements of two sequences based on equality of keys and groups the results. The default equality comparer is used to compare keys.
-[Intersect]               (./intersect)              | Produces the set intersection of two sequences by using the default equality comparer to compare values.
-[Join]                      (./join)                       | Correlates the elements of two sequences based on matching keys. The default equality comparer is used to compare keys.
-[Last]                      (./last)                       | Returns the last element of a sequence.
-[LastOrDefault]         (./lastordefault)          | Returns the last element of a sequence, or a default value if the sequence contains no elements.
-[Max]                         (./max)                          | Returns the maximum value in a sequence of Decimal values.
-[Min]                         (./min)                          | Returns the minimum value in a sequence of Decimal values.
+[Aggregate](./aggregate)              | Applies an accumulator function over a sequence.
+[All](./all)                          | Determines whether all elements of a sequence satisfy a condition.
+[Any](./any)                          | Determines whether a sequence contains any elements.
+[AsEnumerable](./asenumerable)             | Returns the input typed as Iterable.
+[Average](./average)                  | Computes the average of a sequence of Decimal values.
+[Cast](./cast)                       | Casts the elements of an IEnumerable to the specified type.
+[Concat](./concat)                     | Concatenates two sequences.
+[ChunkBy](./chunkby)                     | Group results by contiguous keys.
+[Contains](./contains)                   | Determines whether a sequence contains a specified element by using the default equality comparer.
+[Count](./count)                      | Returns the number of elements in a sequence.
+[DefaultIfEmpty](./defaultifempty)       | Returns the elements of the specified sequence or the type parameter's default value in a singleton collection if the sequence is empty.
+[Distinct](./distinct)                   | Returns distinct elements from a sequence by using the default equality comparer to compare values.
+[ElementAt](./elementat)              | Returns the element at a specified index in a sequence.
+[ElementAtOrDefault](./elementatordefault) | Returns the element at a specified index in a sequence or a default value if the index is out of range.
+[Except](./except)                     | Produces the set difference of two sequences by using the default equality comparer to compare values.
+[First](./first)                      | Returns the first element of a sequence.
+[FirstOrDefault](./firstordefault)         | Returns the first element of a sequence, or a default value if the sequence contains no elements.
+[GroupBy](./groupby)                  | Groups the elements of a sequence according to a specified key selector function.
+[GroupJoin](./groupjoin)              | Correlates the elements of two sequences based on equality of keys and groups the results. The default equality comparer is used to compare keys.
+[Intersect](./intersect)              | Produces the set intersection of two sequences by using the default equality comparer to compare values.
+[Join](./join)                       | Correlates the elements of two sequences based on matching keys. The default equality comparer is used to compare keys.
+[Last](./last)                       | Returns the last element of a sequence.
+[LastOrDefault](./lastordefault)          | Returns the last element of a sequence, or a default value if the sequence contains no elements.
+[Max](./max)                          | Returns the maximum value in a sequence of Decimal values.
+[Min](./min)                          | Returns the minimum value in a sequence of Decimal values.
 [OfType]                    (./oftype)                     | Filters the elements of an IEnumerable based on a specified type.
 [OrderBy]                   (./orderby)                  | Sorts the elements of a sequence in ascending order according to a key.
 [Range]                     (./range)                      | Generates a sequence of integral numbers within a specified range.
